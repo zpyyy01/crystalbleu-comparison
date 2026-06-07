@@ -1,0 +1,27 @@
+# Core dependencies for BLEU/CodeBLEU/CrystalBLEU comparison
+
+# Standard BLEU
+sacrebleu>=2.0.0
+
+# NLTK (used by CrystalBLEU and CodeBLEU)
+nltk>=3.0.0
+
+# Tree-sitter (code parsing)
+tree-sitter>=0.22.0,<0.24.0
+tree-sitter-python>=0.21.0
+tree-sitter-java>=0.21.0
+tree-sitter-javascript>=0.21.0
+tree-sitter-c>=0.21.0
+tree-sitter-cpp>=0.22.0
+tree-sitter-go>=0.21.0
+tree-sitter-ruby>=0.21.0
+tree-sitter-php>=0.22.0
+tree-sitter-c-sharp>=0.21.0
+tree-sitter-rust>=0.21.0
+
+# CrystalBLEU dependencies
+pygments>=2.0.0
+matplotlib>=3.0.0
+mosestokenizer>=1.0.0
+
+# CodeBLEU 
